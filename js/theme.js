@@ -1,7 +1,7 @@
 /* Light / dark theme, loaded in <head> so the page is drawn in the right colours from the start.
    "Auto" follows the device's setting; the choice is kept in this browser. */
 (function () {
-  const KEY = "cellcount.theme";
+  const KEY = "bench-tools.theme";
   const MODES = ["auto", "light", "dark"];
   const get = () => { try { const v = localStorage.getItem(KEY); return MODES.includes(v) ? v : "auto"; } catch { return "auto"; } };
   const apply = m => { if (m === "auto") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", m); };
